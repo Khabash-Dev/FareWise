@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FareWise</title>
+  <link rel="shortcut icon" href="./images/new fav.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav>
+      <a class="brand" href="#"><img src="./images/image_92c20ccb.png" alt="" class="logo-image"></a>
+
+      <a class="header-link" href="#about">About FareWise <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> A simpler way to plan your trip</p>
+        <h1>Know your fare<br>before you <em>go.</em></h1>
+        <p class="hero-text">Choose where you're coming from and where you're heading. Get a fare estimate and plan your journey with a little more confidence.</p>
+        <div class="trust-line"><span class="check">✓</span> Clear route information <span class="dot-separator">·</span> No sign-up needed</div>
+      </div> -->
+
+    <section class="fare-card" aria-labelledby="fare-title">
+      <div class="card-heading">
+        <div>
+          <p class="card-kicker">YOUR JOURNEY</p>
+          <h2 id="fare-title">Where are you going?</h2>
+        </div>
+        <span class="route-icon">↗</span>
+      </div>
+      <form id="fare-form">
+        <label for="from-location">Starting point</label>
+        <div class="select-wrap">
+          <span class="field-icon">●</span>
+          <select id="from-location" name="from" required>
+            <option value="" selected disabled>Choose your starting area</option>
+            <option>Dugbe</option>
+            <option>Challenge</option>
+            <option>Mokola</option>
+            <option>University of Ibadan</option>
+            <option>The Polytechnic Ibadan</option>
+            <option>Ojoo</option>
+            <option>Iwo Road</option>
+            <option>Bodija</option>
+            <option>Orita Merin</option>
+            <option>Apata</option>
+            <option>Ring Road</option>
+            <option>Sango</option>
+          </select>
+        </div>
+
+        <div class="route-connector"><span></span></div>
+
+        <label for="to-location">Destination</label>
+        <div class="select-wrap destination">
+          <span class="field-icon">◆</span>
+          <select id="to-location" name="to" required>
+            <option value="" selected disabled>Where do you want to go?</option>
+            <option>Dugbe</option>
+            <option>Challenge</option>
+            <option>Mokola</option>
+            <option>University of Ibadan</option>
+            <option>The Polytechnic Ibadan</option>
+            <option>Ojoo</option>
+            <option>Iwo Road</option>
+            <option>Bodija</option>
+            <option>Orita Merin</option>
+            <option>Apata</option>
+            <option>Ring Road</option>
+            <option>Sango</option>
+          </select>
+        </div>
+
+        <label for="transport-type">How would you like to travel?</label>
+        <div class="transport-options">
+          <label class="transport-option"><input type="radio" name="transport" value="Bus" checked
+              onclick="chooseTransport(this.value)"><span class="image"><img src="./images/bus.png" alt=""
+                width="100px"></span><span>Bus</span></label>
+          <label class="transport-option"><input type="radio" name="transport" value="Keke"
+              onclick="chooseTransport(this.value)"><span class="transport-image"><img src="./images/maruwa.png" alt=""
+                width="100px"></span><span>Keke</span></label>
+          <label class="transport-option"><input type="radio" name="transport" value="Taxi"
+              onclick="chooseTransport(this.value)"><span class="transport-image"><img src="./images/motor.png" alt=""
+                width="100px"></span><span>Taxi</span></label>
+          <label class="transport-option"><input type="radio" name="transport" value="Bike"
+              onclick="chooseTransport(this.value)"><span class="transport-image"><img src="./images/okada.png" alt=""
+                width="100px"></span><span>Bike</span></label>
+        </div>
+
+        <button class="primary-button" type="button" onclick="checkfare()">Check fare <span>→</span></button>
+        <p class="form-note"><span>i</span> Fares shown are estimates and may change with traffic, time and operator.
+        </p>
+      </form>
+      <div class="result-placeholder" aria-live="polite">
+        <span class="result-spark">✳</span>
+        <!-- <span id="fare-result">Your fare estimate will appear here.</span> -->
+        <p id="fare-result"></p>
+      </div>
+    </section>
+    </section>
+
+    <p class="hero-text" id="about">Choose where you're coming from and where you're heading. Get a fare estimate and
+      plan your journey with a little more confidence.</p>
+    <div class="trust-line"><span class="check">✓</span> Clear route information <span class="dot-separator">·</span> No
+      sign-up needed</div>
+
+</body>
+
+</html>
+<script src="./farewise.js">
+
+</script>
