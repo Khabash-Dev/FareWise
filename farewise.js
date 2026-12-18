@@ -580,7 +580,7 @@ const Bus = {
     iwo_road_challenge: "₦700",
     iwo_road_orita_merin: "₦400",
     iwo_road_apata: "₦800",
-    iwo_road_ringroad: "₦600",
+    iwo_road_ring_road: "₦300",
 
     // From Bodija
     bodija_sango: "₦400",
