@@ -300,7 +300,8 @@ form>label {
     color: #526158;
     font: 13px "DM Sans", sans-serif;
     appearance: none;
-    cursor: pointer
+    cursor: pointer;
+    background-color: green;
 }
 
 .route-connector {
