@@ -301,7 +301,7 @@ form>label {
     font: 13px "DM Sans", sans-serif;
     appearance: none;
     cursor: pointer;
-    background-color: green;
+    padding: 20px;
 }
 
 .route-connector {
